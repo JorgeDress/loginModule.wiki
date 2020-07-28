@@ -11,3 +11,7 @@ Login Module is a program that connects with a MySQL datbase and securely transf
 * * * [1.3.1. Running the program](https://github.com/JorgeDress/loginModule/wiki/Get-started#running-the-program)
 * * * [1.3.2. Editing the parameters](https://github.com/JorgeDress/loginModule/wiki/Get-started#editing-the-parameters)
 * * [1.4. After successful login](https://github.com/JorgeDress/loginModule/wiki/Get-started#after-successful-login)
+* [2. Connection](https://github.com/JorgeDress/loginModule/wiki/Connection)
+* * [2.1. Hosting](https://github.com/JorgeDress/loginModule/wiki/Connection#hosting)
+* * [2.2. Dependencies](https://github.com/JorgeDress/loginModule/wiki/Connection#dependencies)
+* * [2.3. Code](https://github.com/JorgeDress/loginModule/wiki/Connection#code)
