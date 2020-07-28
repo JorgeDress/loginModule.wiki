@@ -1,0 +1,3 @@
+### Login Module
+
+[Readme](https://github.com/JorgeDress/loginModule#readme) | [License](https://github.com/JorgeDress/loginModule/blob/master/LICENSE.md) | [Latest release](https://github.com/JorgeDress/loginModule/releases/latest) | [All releases](https://github.com/JorgeDress/loginModule/releases) | [Package Latest version](https://github.com/JorgeDress/loginModule/packages/316011) | [Package versions](https://github.com/JorgeDress/loginModule/packages/316011/versions) | [Commits](https://github.com/JorgeDress/loginModule/commits/master) | [Create issue](https://github.com/JorgeDress/loginModule/issues/new) | [Pull request](https://github.com/JorgeDress/loginModule/compare) | [GitHub Page](https://jorgedress.github.io/loginModule/)
